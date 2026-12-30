@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.0",
-  "size": 158754230,
-  "sha256": "60dde83c41bc5900f7888a4e70c57843a2f10155205c8e639d7f393563b6adf6",
-  "notes": "Primera versión: Shorts de Roblox, Shorts y videos largos de Minecraft, outlier y transcripción",
-  "url": "https://github.com/cristiancordova1207/TubeRadar-Releases/releases/download/v1.0.0/TubeRadar-1.0.0.zip"
+  "version": "1.1.0",
+  "size": 158756844,
+  "sha256": "62e271fa0b58c9dd6633451c34f7152315cfe04e9a6af1284c3e93ded5d4e9d7",
+  "notes": "Vista de canales, filtro por idioma y traducción de títulos",
+  "url": "https://github.com/cristiancordova1207/TubeRadar-Releases/releases/download/v1.1.0/TubeRadar-1.1.0.zip"
  }
 }
